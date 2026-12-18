@@ -91,7 +91,7 @@ git clone YOUR_REPOSITORY_URL
 
 Alternatively, download and extract the repository.
 
-### 2. Open the Firmware
+### 2. Open the FirmWare
 
 Open the main `.ino` file from the Firmware folder using Arduino IDE.
 
@@ -144,17 +144,13 @@ The PCB design files are included in the repository for reference and further mo
 ```text
 Bitcoin-Gold-Tracker/
 │
-├── Firmware/
-│   └── Bitcoin_Gold_Tracker.ino
+├── FirmWare/
+│   └── code.ino
 │
 ├── PCB/
 │   ├── Schematic/
 │   ├── PCB_Layout/
-│   └── 3D_Models/
-│
-├── Images/
-│   ├── PCB_Design.png
-│   └── PCB_3D_View.png
+|
 │
 ├── README.md
 └── LICENSE
